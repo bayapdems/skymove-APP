@@ -1,0 +1,78 @@
+body {
+font-family: 'Segoe UI', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+background-color: #f0f4f8;
+margin: 0;
+color: #333;
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+
+header {
+    background-color: #00264d;
+    color: white;
+    width: 100%;
+    padding: 20px 0;
+    text-align: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-sizing: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+button, .btn-primary {
+    background-color: #ff6600;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    width: 100;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #e65c00;
+    transform: translateY(-2px);
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+.seat-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.seat {
+    padding: 10px;
+    background: #e0e0e0;
+    border-radius: 5px;
+    text-align: center;
+    cursor: pointer;
+}
