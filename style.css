@@ -76,3 +76,137 @@ th, td {
     text-align: center;
     cursor: pointer;
 }
+
+@media (max-width: 600px) {
+    .container {
+        width: 95%;
+        padding: 15px;
+        margin-top: 10px;
+    }
+
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    .ticket-body {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+    button {
+        padding: 15px;
+    }
+}
+
+.container {
+    animation: fadeIn 0.8s ease-in-out;
+}
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+button:active {
+    transform: scale(0.95);
+}
+
+.hero-section {
+    min-height: 100vh;
+    width: 100%;
+   background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url("skymove.png");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.hero-content p {
+    font-size: 1.5rem;
+    color: #f0f0f0;
+    font-style: italic;
+    margin-bottom: 30px;
+}
+.btn-main {
+    background-color: white !important;
+    color: #00264d !important;
+    width: auto !important;
+    padding: 15px 40px !important;
+    border-radius: 30px !important;
+    font-size: 1.2rem;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+.form-footer {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    color: #1e3a8a;
+    margin-bottom: 20px;
+}
+.form-footer a  { text-decoration: none; color: #1e3a8a;}
+.signup-page {
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.signup-container {
+    width: 90%;
+    max-width: 400px;
+    border: 1px solid #d1d5db;
+    border-radius: 20px;
+    padding: 40px 25px;
+    position: relative;
+    margin-top: 20px;
+}
+.signup-title {
+    position: absolute;
+    top: -25px;
+    left: 20px;
+    background:white ;
+    padding: 0 10px;
+    font-size: 2rem;
+    color: #0d1b2a;
+    font-weight: bold;
+    text-align: center;
+    margin: 0 0 20px 0;
+    position: static;
+}
+.signup-container {
+      width: 380px;
+    border: 1.5px solid #d1d5db;
+    border-radius: 20px;
+    padding: 30px;
+    margin: auto;
+}
+.phone-input {
+    display: flex;
+    gap: 0;
+    margin-bottom: 15px;
+}
+.country-code {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+     border: 1px solid #9ca3af;
+     border-right: none;
+     border-radius: 12px 0 0 12px;
+     padding: 0 10px;
+     background: #f9fafb;
+     font-size: 0.8rem;
+}
+.phone-input {
+    border-radius: 0 12px 12px 0 !important;
+    margin-bottom: 0;
+}
+policy-text {
+    font-size: 0.75rem;
+    color: white;
+    width: 100%;
+    padding: 15px;
+    border-radius: 12px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 1rem;
+}

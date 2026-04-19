@@ -4,27 +4,33 @@
         <link rel="stylesheet" href="style.css">
         <title>Chercher un vol</title></head>
     <body>
+        <div class="container">
         <h2> Ou voulez-vous aller ?</h2>
-        <form>
-       <input type="text" placeholder="ville de depart (ex: Douala )">
-       <input type="text" placeholder="ville d'arrivee (ex: Paris )">
-     <input type="date">
-     <button type="button">Trouver mon vol</button>
-        </form>
-        <h3>Vols disponibles :</h3>
-        <table  border="1"> 
-            <tr>
-        <th>Vol</th>
-        <th>Heure</th>
-        <th>Prix</th>
-        <th>Action</th>
-        </tr>
-        <tr>
-            <td>Douala -> Paris</td>
-            <td>10h45</td>
-            <td>350 000 FCFA</td>
-            <td><a href="siege.html"><button>Choisir ce vol</button></a></td>
-        </tr>
-        </table>
+       <input type="text" id="dep" placeholder="Depart">
+       <input type="text" id="arr" placeholder="Arrivee">
+     <button onclick="afficherVols()">Trouver mon vol</button>
+        
+     <div id="resultats" style="display: none; margin-top: 20px;">
+        <div style="background: #e3f2fd; padding: 15px; border-radius: 10px; border-left: 5px solid #00264d;">
+<p> <strong> vol direct trouver !</strong></p>
+<p id="vol-info"></p>
+<a href="siege.html"><button>Reserver ce vol</button></a>
+        </div>
+        </div>
+     </div>
+       
+     <script>
+        function afficherVols() {
+            const depart = document.getElementById('dep').value;
+            const Arrivee = document.getElementById('arr').value;
+
+            if(depart && Arrivee) {
+                document.getElementById('vol-info').innerText = depart + "->" + Arrivee + "(10h45)";
+                document.getElementById('resultats').style.display =  "block";
+            } else {
+                
+            }
+        }
+     </script>
     </body>
 </html>

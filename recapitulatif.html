@@ -1,17 +1,43 @@
 <!DOCTYPE html>
 <html>
     <head>
-      <link rel="stylesheet" href="style.css">
-        <title>Recapitulatif</title></head>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="style.css">
+        <title>SkyMove - votre billet</title>
+    
+        <style>
+          .ticket {
+               border: 2px dashed #00264d; 
+               border-radius:15px; 
+               padding: 20px; 
+            overflow: hidden;
+            margin: 20px 0;
+        }
+        .ticket-header {
+            font-weight: bold;
+            color: #00264d;
+            margin-bottom: 15px;
+        }
+    </style> </head>
     <body>
-        <h2> Resumer de votre voyage</h2>
+        <header>
+            <h1>SKYMOVE</h1>
+        </header>
+
+        <div class="container">
+ <h2> Resumer de votre voyage</h2>
+  <div class="ticket">
+     <div class="ticket-header">BOARDING PASS - SKYMOVE </div>
         <ul>
             <li><strong>passager :</strong> [Nom du compte]</li>
             <li><strong>Vol :</strong> Douala ---> Paris</li>
             <li><strong>siege choisi :</strong> 1A (Hublot)</li>
             <li><strong>Prix total :</strong> 350 000 FCFA</li>
         </ul>
+        </div>
+       
         <p>En cliquant sur confirmer, votre billet sera generer.</p>
         <a href="confirmation.html"><button>Confirmer et Payer</button></a>
+        <a href="siege.html">Page precedente</a>
     </body>
 </html>

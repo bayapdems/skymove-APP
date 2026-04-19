@@ -2,12 +2,55 @@
 <html>
     <head>
        <link rel="stylesheet" href="style.css">
-        <title>Confirmation</title></head>
+        <title>SkyMove - Confirmation</title>
+    <style>
+        .sucess-icon {
+            font-size: 50px;
+            color: #28a745;
+            margin-bottom: 20px;
+        }
+        .conf-box {
+            text-align: center;
+            border: 2px solid #28a745;
+            padding: 30px;
+            border-radius: 20px;
+            background: #f8fff9;
+        }
+        #ticket-num {
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 24px;
+            background: #eee;
+            padding: 5px 15px;
+            border-radius: 5px;
+            color: #00264d;
+        }
+    </style>
+    </head>
     <body>
-        <h2 style="color: green;"> Reservation Confirmee !</h2>
-        <p>Merci d'avoir choisi SkyMove.</p>
-        <p>Votre numero de dossier est : <strong>#SM-2026-99</strong></p>
-        <p>Un email de confirmation a ete envoyer</p>
-<a href="index.html">Retour a l'acceuil</a>
+        <header><h1>SKYMOVE</h1></header>
+        <div class="container">
+            <div class="conf-box">
+                <div class="success-icon">correct</div>
+                <h2>Reservation Validee !</h2>
+                <p>Votre voyage est officiellement enregistrer dans notre systeme.</p>
+                
+                <p>Numero de dossier</p>
+                <div id="ticket-num">GENERATION...</div>
+                <p style="margin-top: 20px; font-size: 0.9cm; color: #666;">
+              Un email contenant votre QR Code a ete envoyer a l'adresse associee a votre compte.
+                </p>
+            </div>
+            <button onclick="window.print()" style="background: #333; margin-top: 20px;">Imprimer le recu</button>
+            <a href="index.html"><button class="btn-primary" style="background: #00264d;"> Retour a l'acceuil</button></a>
+        </div>
+        <script>
+            window.onload = function() {
+                const randomId = Math.floor(Math.random() * 9000) + 1000;
+                const code = "SM-" + randomId + "-DLA";
+                document.getElementById('ticket-num').innerText = code;
+            };
+        </script>
+        
+<a href="recapitulatif.html">Page precedente</a>
     </body>
 </html>

@@ -2,19 +2,68 @@
 <html>
     <head>
       <link rel="stylesheet" href="style.css">  
-        <title>Choix du siege</title></head>
+        <title>SkyMove -  Choisir un siege</title>
+    <style>
+        .cabin {
+            display: grid;
+            grid-template-columns: 50px 50px 30px 50px 50px;
+            gap: 10px;
+            justify-content: center;
+            background: #e5e5e5;
+            padding: 20px;
+            border-radius: 50px 50px 10px 10px ;
+        }
+        .seat {
+            width: 40px;
+            height: 45px;
+            background: #fff;
+            border: 2px solid #00264d;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            cursor: pointer;
+        }
+        .seat.occupied {background: #d1d1d1; border-radius: #999 ; color: #777; cursor: not-allowed;}
+            .seat.selected {background: #ff6600; color: white; border-color:#ff6600; }
+        .aisle {display: flex; align-items: center; justify-content: center; font-weight: bold; color: #999; }
+</style>
+</head>
     <body>
-        <h2> Selectionnez votre siege</h2>
-        <p>Legende : [H] Hublot | [C] Couloir | [X] Occuper</p>
-        <form action="recapitulatif.html">
-            <label>Rangee 1 :</label>
-       <input type="radio" name="siege" value="1A"> 1A (H)
-       <input type="radio" name="siege" value="1B"> 1B (C)
-        |Couloir|
-        <input type="radio" name="siege" value="1C" disabled> 1C (X)
-         <input type="radio" name="siege" value="1D"> 1D (H)
-             <br><br>
-     <button type="submit">confirmer le siege</button>
-        </form>
+        <header>
+            <h1>SKYMOVE</h1>
+            <p>Selection du siege - vol SM-502</p>
+        </header>
+        <div class="container">
+            <h3>Cliquez sur un siege disponible</h3>
+
+        <div class="cabin">
+            <div class="seat" onclick="selectseat(this)">1A</div>
+            <div class="seat" onclick="selectseat(this)">1B</div>
+            <div class="aisle"></div>
+            <div class="seat occupied">1C</div>
+            <div class="seat" onclick="selectseat(this)">1D</div>
+
+            <div class="seat" onclick="selectseat(this)">2A</div>
+            <div class="seat" onclick="selectseat(this)">2B</div>
+            <div class="aisle"></div>
+            <div class="seat" onclick="selectseat(this)">2C</div>
+            <div class="seat" onclick="selectseat(this)">2D</div>
+        </div>
+        <div id="choix-info " style="margin-top: 20px; text-align: center; font-weight: bold; color: #00264d;">
+            siege selectionner : 
+        </div>
+       <a href="recapitulatif.html"><button id="btn-confirmer" >Confirmer la selection</button></a>
+       </div>
+       <script>
+        function selectseat(element) {
+            document.querySelectorAll('.seat').forEach(s => s.classList.remove('selected'));
+            element.classList.add('selected');
+            document.getElementById('choix-info').innerText = "siege selectionner :" + element.innerText;
+            document.getElementById('btn-confirmer').disabled = false;
+        }
+       </script>
+       <a href="recherche.html">Page precedente</a>
     </body>
 </html>

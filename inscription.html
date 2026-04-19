@@ -2,15 +2,33 @@
 <html>
     <head>
         <link rel="stylesheet" href="style.css">
-        <title>Inscription - SkyMove</title></head>
-    <body>
-        <h2>Creer un compte passager</h2>
+        <title>SkyMove - Inscription</title></head>
+    <body class="signup-page">
+        <div class="signup-container"></div>
+        <h1 class="signup-title">Inscription</h1>
         <form action="recherche.html">
-        <label>Nom :</label> <input type="text" required><br>
-        <label>Prenom :</label> <input type="text" required><br>
-        <label>Email :</label> <input type="email" required><br>
-        <label>Mot de passe :</label> <input type="password" required><br>
-        <button type="submit">S'inscrire et continuer</button>
+            <input type="text" placeholder="nom" required>
+            <input type="text" placeholder="prenom" required>
+            <input type="date"  value="2000-01-01">
+            <input type="email" placeholder="email" required>
+            <div class="phone-input">
+                <div class="country-code">
+                    <img src="flag-cm.png" width="20" alt="Cameroun">
+                    <span>+237</span>
+                </div>
+<input type="tel" placeholder="numero de telephone sans l'indicatif">
+            </div>
+            <input type="password" placeholder="entrez votre mot de passe" required>
+            <input type="password" placeholder="confirmer votre mot de passe" required>
+            <div class="form-footer">
+                <a href="#">Deja un compte?</a>
+                <label><input type="checkbox"> Se souvenir de moi</label>
+                </div>
+                <p class="policy-text">
+                    En creant un compte, vous acceptez nos <a href="#">Conditions d'utilisation</a>
+                </p>
+                <button type="submit" class="btn-signup">S'inscrire</button>
         </form>
+        </div>
     </body>
 </html>
